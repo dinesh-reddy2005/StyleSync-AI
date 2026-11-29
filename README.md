@@ -2,6 +2,10 @@
 
 ### Your Personal AI Fashion Stylist
 
+🌐 **Live Demo:** [Try StyleSync AI](https://new-stylesync-ai.lovable.app)
+
+💻 **Source Code:** [GitHub Repository](https://github.com/dinesh-reddy2005/StyleSync-AI)
+
 StyleSync AI is an AI-powered fashion assistant designed to help users make smarter fashion decisions through personalized styling, wardrobe recommendations, intelligent outfit matching, and AI-driven fashion experiences.
 
 The goal of StyleSync AI is to make choosing outfits easier, improve confidence in fashion decisions, and create a personalized digital styling experience.
