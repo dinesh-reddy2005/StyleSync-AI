@@ -1,112 +1,290 @@
-# StyleSync AI
+# StyleSync AI 👗
 
-I am building an AI-powered fashion assistant platform called “StyleSync AI”.
+### Your Personal AI Fashion Stylist
 
-StyleSync AI helps users choose better outfits using:
+StyleSync AI is an AI-powered fashion assistant designed to help users make smarter fashion decisions through personalized styling, wardrobe recommendations, intelligent outfit matching, and AI-driven fashion experiences.
 
-- AI-powered fashion recommendations
+The goal of StyleSync AI is to make choosing outfits easier, improve confidence in fashion decisions, and create a personalized digital styling experience.
 
-- Virtual try-on technology
+---
 
-- Body-fit analysis
+## 🚀 Project Overview
 
-- Personalized styling suggestions
+Choosing the right outfit can be challenging. People often struggle with outfit combinations, matching clothing with different occasions, finding styles that suit them, and making confident fashion decisions.
 
-- Smart wardrobe matching
+StyleSync AI aims to solve these problems by combining artificial intelligence, personalization, and modern web technologies into a single fashion assistant platform.
 
-The goal of this application is to improve online shopping confidence, reduce wrong purchases, and provide users with a futuristic AI-driven fashion experience.
+The application is being developed with a modern, responsive, and premium fashion-tech interface.
 
-I want this application to feel like a premium AI startup product with:
+---
 
-- Modern futuristic UI
+## ✨ Key Features
 
-- Fashion-tech aesthetics
+### 👔 AI-Powered Fashion Recommendations
+Personalized outfit and styling suggestions based on user preferences, fashion choices, and occasions.
 
-- Smooth animations
+### 🧥 Smart Wardrobe Management
+A digital wardrobe experience designed to help users organize clothing items and discover outfit combinations.
 
-- Glassmorphism effects
+### 🪞 Virtual Try-On
+An AI-powered virtual try-on experience intended to help users visualize clothing before making fashion or shopping decisions.
 
-- Dark mode support
+### 📐 Body-Fit & Style Analysis
+Personalized styling insights based on body-fit preferences and individual fashion characteristics.
 
-- Responsive design
+### 🤖 AI Fashion Stylist
+An intelligent fashion assistant designed to answer styling questions, suggest outfits, and provide personalized fashion guidance.
 
-The app should help users:
+### 🎨 Personalized Styling
+Fashion suggestions tailored to individual preferences, occasions, clothing combinations, and personal style.
 
-- Discover outfits that suit their body type
+### 🛍️ Smart Fashion Discovery
+A future-ready fashion discovery experience designed to help users explore clothing and make more informed fashion choices.
 
-- Try outfits virtually before purchasing
+> Feature availability may vary as the project continues to evolve.
 
-- Get AI-generated style recommendations
+---
 
-- Match clothing combinations intelligently
+## 🎯 Problem Statement
 
-- Receive fashion advice from an AI stylist
+Fashion decisions can be time-consuming and confusing.
 
-Main features planned:
+Users often face challenges such as:
 
-1. AI outfit recommendation system
+- Choosing outfits for different occasions
+- Finding clothing combinations that work together
+- Understanding personal style preferences
+- Visualizing outfits before purchasing
+- Making confident fashion decisions
+- Discovering clothing that complements their preferences
 
-2. Virtual try-on feature
+StyleSync AI aims to simplify these challenges through AI-powered personalization and intelligent fashion assistance.
 
-3. Body-fit analysis
+---
 
-4. AI fashion stylist chatbot
+## 🛠️ Tech Stack
 
-5. Smart wardrobe matching
-
-6. Trending fashion suggestions
-
-7. Outfit confidence score
-
-8. E-commerce fashion integration
-
-Tech stack preference:
-
+### Frontend
 - React
-
-- Next.js
-
+- TypeScript
+- Vite
+- TanStack Start
+- TanStack Router
 - Tailwind CSS
+- shadcn/ui
+- Radix UI
 
-- Firebase or Supabase
+### Backend & Database
+- Supabase
+- PostgreSQL
+- Supabase Authentication
+- Supabase services
 
-- OpenAI API
+### AI & Intelligent Features
+- AI-powered fashion recommendation workflows
+- Generative AI integrations (planned/integration-dependent)
+- Personalized styling logic
+- AI-assisted fashion experiences
 
-I want to build this project phase-by-phase.
+### Development Tools
+- Git
+- GitHub
+- ESLint
+- Prettier
+- npm
+- Lovable
 
-Start by helping me create:
+### Deployment & Infrastructure
+- Cloudflare tooling
+- Wrangler
+- Vite
 
-- A modern landing page
+---
 
-- Authentication system
+## 🏗️ Project Structure
 
-- Dashboard UI
+```text
+StyleSync-AI/
+│
+├── public/                 # Static assets
+│
+├── src/                    # Application source code
+│
+├── supabase/               # Supabase configuration and resources
+│
+├── .gitignore              # Git ignored files
+├── .prettierrc             # Formatting configuration
+├── eslint.config.js         # ESLint configuration
+├── package.json             # Dependencies and scripts
+├── package-lock.json        # npm dependency lockfile
+├── tsconfig.json            # TypeScript configuration
+├── vite.config.ts           # Vite configuration
+├── wrangler.jsonc           # Cloudflare configuration
+│
+└── README.md
+```
 
-- User onboarding flow
+---
 
-- Premium futuristic design system
+## 💻 Getting Started
 
-The final product should look modern, investor-ready, and visually impressive like a real AI fashion startup.
+Follow these instructions to run StyleSync AI locally.
 
-This project was built with [Lovable](https://lovable.dev).
+### Prerequisites
 
-**Live app**: https://new-stylesync-ai.lovable.app
+Install the following:
 
-## Build with Lovable
+- Node.js
+- npm
+- Git
+- Visual Studio Code
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/95f501ee-2457-4ee3-9ec3-3e57446f16cf).
+Check your installations:
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+```bash
+node --version
+npm --version
+git --version
+```
 
-## Development
+### 1. Clone the Repository
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+```bash
+git clone https://github.com/dinesh-reddy2005/StyleSync-AI.git
+```
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+### 2. Navigate to the Project
+
+```bash
+cd StyleSync-AI
+```
+
+### 3. Open the Project in VS Code
+
+```bash
+code .
+```
+
+### 4. Install Dependencies
+
+```bash
+npm install
+```
+
+### 5. Configure Environment Variables
+
+Create a local `.env` file in the project root.
+
+Add the environment variables required by the application.
+
+Example:
+
+```env
+SUPABASE_PROJECT_ID=your_project_id
+SUPABASE_URL=your_supabase_url
+SUPABASE_PUBLISHABLE_KEY=your_publishable_key
+
+VITE_SUPABASE_PROJECT_ID=your_project_id
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_PUBLISHABLE_KEY=your_publishable_key
+```
+
+Replace the placeholders with your own Supabase project configuration.
+
+**Never commit your `.env` file or private API keys to GitHub.**
+
+### 6. Start the Development Server
+
+```bash
 npm run dev
 ```
+
+Open the local URL displayed in your terminal to access the application.
+
+---
+
+## 📜 Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Start development server |
+| `npm run build` | Build the application |
+| `npm run build:dev` | Development build |
+| `npm run preview` | Preview production build |
+| `npm run lint` | Run ESLint |
+| `npm run format` | Format files with Prettier |
+
+---
+
+## 🔐 Environment Variables
+
+Environment variables are used to configure integrations and services.
+
+| Variable | Description |
+|---|---|
+| `SUPABASE_PROJECT_ID` | Supabase project identifier |
+| `SUPABASE_URL` | Supabase project URL |
+| `SUPABASE_PUBLISHABLE_KEY` | Supabase publishable key |
+| `VITE_SUPABASE_PROJECT_ID` | Frontend project identifier |
+| `VITE_SUPABASE_URL` | Frontend Supabase URL |
+| `VITE_SUPABASE_PUBLISHABLE_KEY` | Frontend publishable key |
+
+Create your own `.env` file locally. Do not upload credentials to the repository.
+
+---
+
+## 📌 Current Project Status
+
+StyleSync AI is an actively developing project.
+
+The application is evolving through different stages of development, including:
+
+- Frontend development
+- UI/UX improvements
+- Backend integration
+- AI-powered fashion capabilities
+- Personalization workflows
+- Feature testing and optimization
+
+The repository represents the current development version. Features may be under development or subject to change.
+
+---
+
+## 🗺️ Future Roadmap
+
+- [ ] Advanced personalized outfit recommendation engine
+- [ ] AI-powered virtual try-on
+- [ ] Intelligent wardrobe management
+- [ ] AI fashion stylist chatbot
+- [ ] Body-fit and style personalization
+- [ ] Fashion trend discovery
+- [ ] Outfit compatibility scoring
+- [ ] Personalized fashion profiles
+- [ ] Improved mobile responsiveness
+- [ ] Production deployment and optimization
+
+---
+
+## 🌟 Project Vision
+
+StyleSync AI aims to transform the way people interact with fashion by bringing personalized styling, intelligent recommendations, wardrobe management, and AI-powered fashion assistance together into one seamless experience.
+
+**Discover your style. Dress with confidence. Style smarter with AI.**
+
+---
+
+## 👨‍💻 Developer
+
+**Dinesh Reddy**
+
+GitHub: [@dinesh-reddy2005](https://github.com/dinesh-reddy2005)
+
+Project Repository: [StyleSync AI](https://github.com/dinesh-reddy2005/StyleSync-AI)
+
+---
+
+## 📄 License
+
+A license has not yet been specified for this repository.
+
+If you intend to make the project open source, consider adding an appropriate license before accepting external contributions.
